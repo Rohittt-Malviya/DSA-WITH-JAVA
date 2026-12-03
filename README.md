@@ -287,6 +287,7 @@ This portfolio demonstrates selecting appropriate data structures, improving ove
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0001-two-sum/) | Easy |
 | [0014-longest-common-prefix](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0014-longest-common-prefix/) | Easy |
 | [0016-3sum-closest](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0016-3sum-closest/) | Medium |
 | [0027-remove-element](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0027-remove-element/) | Easy |
@@ -331,6 +332,7 @@ This portfolio demonstrates selecting appropriate data structures, improving ove
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0001-two-sum/) | Easy |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0037-sudoku-solver](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0037-sudoku-solver/) | Hard |
 | [0073-set-matrix-zeroes](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0073-set-matrix-zeroes/) | Medium |
