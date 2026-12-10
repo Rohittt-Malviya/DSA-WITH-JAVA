@@ -331,6 +331,7 @@ This portfolio demonstrates selecting appropriate data structures, improving ove
 | [3731-find-missing-elements](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3731-find-missing-elements/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3895-count-digit-appearances](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3895-count-digit-appearances/) | Medium |
+| [3898-find-the-degree-of-each-vertex](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3898-find-the-degree-of-each-vertex/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -457,6 +458,7 @@ This portfolio demonstrates selecting appropriate data structures, improving ove
 | [0073-set-matrix-zeroes](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0867-transpose-matrix](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0867-transpose-matrix/) | Easy |
 | [2326-spiral-matrix-iv](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2326-spiral-matrix-iv/) | Medium |
+| [3898-find-the-degree-of-each-vertex](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3898-find-the-degree-of-each-vertex/) | Easy |
 ## Dancing Links
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -555,4 +557,8 @@ This portfolio demonstrates selecting appropriate data structures, improving ove
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3432-count-partitions-with-even-sum-difference/) | Easy |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3898-find-the-degree-of-each-vertex](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3898-find-the-degree-of-each-vertex/) | Easy |
 <!---LeetCode Topics End-->
