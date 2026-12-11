@@ -328,6 +328,7 @@ This portfolio demonstrates selecting appropriate data structures, improving ove
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3300-minimum-element-after-replacement-with-digit-sum/) | Easy |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3432-count-partitions-with-even-sum-difference/) | Easy |
 | [3467-transform-array-by-parity](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3467-transform-array-by-parity/) | Easy |
+| [3701-compute-alternating-sum](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3701-compute-alternating-sum/) | Easy |
 | [3731-find-missing-elements](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3731-find-missing-elements/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3895-count-digit-appearances](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3895-count-digit-appearances/) | Medium |
@@ -484,6 +485,7 @@ This portfolio demonstrates selecting appropriate data structures, improving ove
 | [2326-spiral-matrix-iv](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2326-spiral-matrix-iv/) | Medium |
 | [2460-apply-operations-to-an-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2460-apply-operations-to-an-array/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3701-compute-alternating-sum](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3701-compute-alternating-sum/) | Easy |
 | [3959-check-good-integer](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3959-check-good-integer/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
