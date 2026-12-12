@@ -310,6 +310,7 @@ This portfolio demonstrates selecting appropriate data structures, improving ove
 | [0817-linked-list-components](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0817-linked-list-components/) | Medium |
 | [0867-transpose-matrix](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0867-transpose-matrix/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0905-sort-array-by-parity/) | Easy |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1816-truncate-sentence](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/1816-truncate-sentence/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
@@ -367,6 +368,7 @@ This portfolio demonstrates selecting appropriate data structures, improving ove
 | [0016-3sum-closest](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0016-3sum-closest/) | Medium |
 | [0147-insertion-sort-list](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0147-insertion-sort-list/) | Medium |
 | [0905-sort-array-by-parity](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0905-sort-array-by-parity/) | Easy |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [3467-transform-array-by-parity](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3467-transform-array-by-parity/) | Easy |
 | [3731-find-missing-elements](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3731-find-missing-elements/) | Easy |
@@ -502,6 +504,7 @@ This portfolio demonstrates selecting appropriate data structures, improving ove
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0023-merge-k-sorted-lists/) | Hard |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 ## Merge Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
