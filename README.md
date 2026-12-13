@@ -183,6 +183,7 @@ This portfolio demonstrates selecting appropriate data structures, improving ove
 | [1486-xor-operation-in-an-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/1486-xor-operation-in-an-array/) | Easy |
 | [1688-count-of-matches-in-tournament](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/1688-count-of-matches-in-tournament/) | Easy |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/1716-calculate-money-in-leetcode-bank/) | Easy |
+| [1822-sign-of-the-product-of-an-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 | [2413-smallest-even-multiple](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2413-smallest-even-multiple/) | Easy |
@@ -316,6 +317,7 @@ This portfolio demonstrates selecting appropriate data structures, improving ove
 | [0905-sort-array-by-parity](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0905-sort-array-by-parity/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1816-truncate-sentence](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/1816-truncate-sentence/) | Easy |
+| [1822-sign-of-the-product-of-an-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
