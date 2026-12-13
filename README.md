@@ -251,6 +251,7 @@ This portfolio demonstrates selecting appropriate data structures, improving ove
 | [3110-score-of-a-string](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3110-score-of-a-string/) | Easy |
 | [3146-permutation-difference-between-two-strings](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3146-permutation-difference-between-two-strings/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3794-reverse-string-prefix](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3794-reverse-string-prefix/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -287,6 +288,7 @@ This portfolio demonstrates selecting appropriate data structures, improving ove
 | [2149-rearrange-array-elements-by-sign](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2460-apply-operations-to-an-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2460-apply-operations-to-an-array/) | Easy |
+| [3794-reverse-string-prefix](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3794-reverse-string-prefix/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
