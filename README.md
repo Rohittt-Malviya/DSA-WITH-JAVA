@@ -196,6 +196,7 @@ This portfolio demonstrates selecting appropriate data structures, improving ove
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3300-minimum-element-after-replacement-with-digit-sum/) | Easy |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3432-count-partitions-with-even-sum-difference/) | Easy |
+| [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
 | [3783-mirror-distance-of-an-integer](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3783-mirror-distance-of-an-integer/) | Easy |
 | [3870-count-commas-in-range](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3870-count-commas-in-range/) | Easy |
@@ -336,6 +337,7 @@ This portfolio demonstrates selecting appropriate data structures, improving ove
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3300-minimum-element-after-replacement-with-digit-sum/) | Easy |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3432-count-partitions-with-even-sum-difference/) | Easy |
 | [3467-transform-array-by-parity](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3467-transform-array-by-parity/) | Easy |
+| [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3701-compute-alternating-sum](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3701-compute-alternating-sum/) | Easy |
 | [3731-find-missing-elements](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3731-find-missing-elements/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
