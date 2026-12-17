@@ -262,6 +262,7 @@ This portfolio demonstrates selecting appropriate data structures, improving ove
 | [0367-valid-perfect-square](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0367-valid-perfect-square/) | Easy |
 | [0633-sum-of-square-numbers](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -291,6 +292,7 @@ This portfolio demonstrates selecting appropriate data structures, improving ove
 | [2149-rearrange-array-elements-by-sign](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2460-apply-operations-to-an-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2460-apply-operations-to-an-array/) | Easy |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [3794-reverse-string-prefix](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3794-reverse-string-prefix/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Array
@@ -331,6 +333,7 @@ This portfolio demonstrates selecting appropriate data structures, improving ove
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [2574-left-and-right-sum-differences](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2574-left-and-right-sum-differences/) | Easy |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [2942-find-words-containing-character](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2942-find-words-containing-character/) | Easy |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
@@ -379,6 +382,7 @@ This portfolio demonstrates selecting appropriate data structures, improving ove
 | [0905-sort-array-by-parity](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0905-sort-array-by-parity/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [3467-transform-array-by-parity](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3467-transform-array-by-parity/) | Easy |
 | [3731-find-missing-elements](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3731-find-missing-elements/) | Easy |
 ## Linked List
