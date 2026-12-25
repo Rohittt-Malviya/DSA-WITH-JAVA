@@ -316,6 +316,7 @@ This portfolio demonstrates selecting appropriate data structures, improving ove
 | [0119-pascals-triangle-ii](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0189-rotate-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0189-rotate-array/) | Medium |
+| [0561-array-partition](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0561-array-partition/) | Easy |
 | [0705-design-hashset](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0705-design-hashset/) | Easy |
 | [0746-min-cost-climbing-stairs](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0817-linked-list-components](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0817-linked-list-components/) | Medium |
@@ -384,6 +385,7 @@ This portfolio demonstrates selecting appropriate data structures, improving ove
 | ------- | ------- |
 | [0016-3sum-closest](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0016-3sum-closest/) | Medium |
 | [0147-insertion-sort-list](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0147-insertion-sort-list/) | Medium |
+| [0561-array-partition](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0561-array-partition/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0905-sort-array-by-parity/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/1877-minimize-maximum-pair-sum-in-array/) | Medium |
@@ -590,5 +592,10 @@ This portfolio demonstrates selecting appropriate data structures, improving ove
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0561-array-partition](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0561-array-partition/) | Easy |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/1877-minimize-maximum-pair-sum-in-array/) | Medium |
+## Counting Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0561-array-partition](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0561-array-partition/) | Easy |
 <!---LeetCode Topics End-->
