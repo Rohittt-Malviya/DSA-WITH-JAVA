@@ -288,6 +288,7 @@ This portfolio demonstrates selecting appropriate data structures, improving ove
 | [0633-sum-of-square-numbers](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [0876-middle-of-the-linked-list](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0905-sort-array-by-parity/) | Easy |
+| [0977-squares-of-a-sorted-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/1721-swapping-nodes-in-a-linked-list/) | Medium |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/1877-minimize-maximum-pair-sum-in-array/) | Medium |
 | [2000-reverse-prefix-of-word](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2000-reverse-prefix-of-word/) | Easy |
@@ -324,6 +325,7 @@ This portfolio demonstrates selecting appropriate data structures, improving ove
 | [0817-linked-list-components](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0817-linked-list-components/) | Medium |
 | [0867-transpose-matrix](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0867-transpose-matrix/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0905-sort-array-by-parity/) | Easy |
+| [0977-squares-of-a-sorted-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1816-truncate-sentence](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/1816-truncate-sentence/) | Easy |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
@@ -390,6 +392,7 @@ This portfolio demonstrates selecting appropriate data structures, improving ove
 | [0147-insertion-sort-list](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0147-insertion-sort-list/) | Medium |
 | [0561-array-partition](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0561-array-partition/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0905-sort-array-by-parity/) | Easy |
+| [0977-squares-of-a-sorted-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/1877-minimize-maximum-pair-sum-in-array/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
