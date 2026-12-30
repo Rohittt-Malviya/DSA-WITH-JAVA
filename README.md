@@ -330,6 +330,7 @@ This portfolio demonstrates selecting appropriate data structures, improving ove
 | [1816-truncate-sentence](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/1816-truncate-sentence/) | Easy |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/1877-minimize-maximum-pair-sum-in-array/) | Medium |
+| [1920-build-array-from-permutation](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -506,6 +507,7 @@ This portfolio demonstrates selecting appropriate data structures, improving ove
 | [0258-add-digits](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0258-add-digits/) | Easy |
 | [0867-transpose-matrix](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/0867-transpose-matrix/) | Easy |
 | [1688-count-of-matches-in-tournament](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/1688-count-of-matches-in-tournament/) | Easy |
+| [1920-build-array-from-permutation](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/1920-build-array-from-permutation/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
