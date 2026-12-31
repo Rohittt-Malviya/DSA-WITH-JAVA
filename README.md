@@ -189,6 +189,7 @@ This portfolio demonstrates selecting appropriate data structures, improving ove
 | [2235-add-two-integers](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2235-add-two-integers/) | Easy |
 | [2413-smallest-even-multiple](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2413-smallest-even-multiple/) | Easy |
 | [2469-convert-the-temperature](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2469-convert-the-temperature/) | Easy |
+| [2485-find-the-pivot-integer](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2485-find-the-pivot-integer/) | Easy |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [2652-sum-multiples](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2652-sum-multiples/) | Easy |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2807-insert-greatest-common-divisors-in-linked-list/) | Medium |
@@ -591,6 +592,7 @@ This portfolio demonstrates selecting appropriate data structures, improving ove
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2485-find-the-pivot-integer](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2485-find-the-pivot-integer/) | Easy |
 | [2574-left-and-right-sum-differences](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/2574-left-and-right-sum-differences/) | Easy |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/Rohittt-Malviya/DSA-WITH-JAVA/tree/main/3432-count-partitions-with-even-sum-difference/) | Easy |
 ## Graph Theory
